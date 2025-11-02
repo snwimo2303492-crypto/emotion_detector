@@ -1,1 +1,1 @@
-https://github.com/thomasayomide2008-oss/face-recognition-project
+https://github.com/snwimo2303492-crypto/emotion_detector
